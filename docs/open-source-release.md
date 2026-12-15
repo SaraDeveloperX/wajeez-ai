@@ -24,8 +24,8 @@ working checklist, not a claim that the application is secure or production-read
       MIT license added to the release candidate.
 - [x] Remove original font binaries and original graphic assets from the candidate
       tree; use system fonts and replacement SVG wordmarks/icon.
-- [ ] Verify a fresh snapshot is imported into a separate repository with no
-      inherited private history before public visibility. Do not make the
+- [x] Imported the verified source snapshot into a separate private repository
+      (`wajeez-ai`) without importing the original Git history. Do not make the
       original repository public: removed assets remain in its Git history.
 - [ ] Review privacy disclosures and retention for stored analysis/Ask data,
       OpenAI and Pinecone processing, and repository visibility changes.
@@ -66,3 +66,5 @@ No application is submitted by this checklist.
 ## Snapshot handoff
 
 The release workflow exports a source-only ZIP from the verified candidate commit using `git archive`. It excludes Git history by construction, checks for font binaries and non-approved graphic assets, scans the extracted source, and stores the ZIP as a private Actions artifact. This is not a public release. Import into a separate empty private repository, make a fresh initial commit, rerun checks, review unresolved gates, and obtain approval before public visibility.
+
+The separate repository now owns its independent CI configuration. Its source snapshot passed the original candidate checks; repeat all checks on the new repository's own main branch before public visibility.

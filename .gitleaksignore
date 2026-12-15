@@ -1,2 +1,0 @@
-# Verified false positive: an immutable public Git commit pin for fastapi/full-stack-fastapi-template, not a credential.
-150618f40e5fbcf781732545058d945e209d5bc3:backend/evaluation/hierarchical_repository_map_eval.py:generic-api-key:42

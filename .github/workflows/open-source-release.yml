@@ -2,7 +2,9 @@ name: Open source release checks
 
 on:
   push:
-    branches: [opensource-preparation]
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -31,7 +33,7 @@ jobs:
             -v "$report_dir:/report" \
             zricethezav/gitleaks:v8.24.3 git /repo \
             --redact=100 --no-banner --log-opts="--all" --exit-code=1 \
-            --gitleaks-ignore-path=/repo/.gitleaksignore \
+            --config=/repo/.gitleaks-source.toml \
             --report-format=json --report-path=/report/findings.json || result=$?
           REPORT_PATH="$report_dir/findings.json" python - <<'PY'
           import json
@@ -180,7 +182,7 @@ jobs:
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: wajeez-private-source-candidate
+          name: wajeez-source
           path: ${{ runner.temp }}/wajeez-source.zip
           retention-days: 7
           if-no-files-found: error
