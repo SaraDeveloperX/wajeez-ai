@@ -1,0 +1,14 @@
+{
+  "recorded_from": "maximum_quality_offline_final.json",
+  "protected_regression_floors": {
+    "valid_source_path_rate": 1.0,
+    "invalid_path_count_maximum": 0,
+    "important_file_precision_minimum": 0.8888888888888888,
+    "entry_point_accuracy_minimum": 1.0,
+    "start_here_usefulness_minimum": 0.9777777777777779,
+    "technology_stack_accuracy_minimum": 1.0,
+    "architecture_accuracy_minimum": 1.0,
+    "unsupported_deterministic_claims_maximum": 0
+  },
+  "policy": "Reject or revert chat changes that violate any protected analysis threshold."
+}

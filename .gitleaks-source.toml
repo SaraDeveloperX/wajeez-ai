@@ -1,0 +1,13 @@
+title = "Wajeez source snapshot scan"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+  [[rules.allowlists]]
+  description = "Verified public Git commit pin; not a credential"
+  condition = "AND"
+  paths = ['''(^|/)backend/evaluation/hierarchical_repository_map_eval\.py$''']
+  regexTarget = "secret"
+  regexes = ['''^546f18469c30fb1748da21f044189f2f83639ea6$''']

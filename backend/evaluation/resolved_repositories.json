@@ -1,0 +1,47 @@
+[
+  {
+    "repo": "nextjs/saas-starter",
+    "ref": "6e33e58b1e553a41fe22e6b941a7229a002de361",
+    "metadata": {"name": "saas-starter", "full_name": "nextjs/saas-starter", "description": "Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.", "language": "TypeScript", "private": false, "stars": 16000, "forks": 2686, "open_issues_count": 53, "default_branch": "main", "html_url": "https://github.com/nextjs/saas-starter", "created_at": "2024-09-10T00:18:56Z", "updated_at": "2026-08-01T18:27:02Z"}
+  },
+  {
+    "repo": "vitejs/vite",
+    "ref": "e6b6b167afa0a80548829d1f24a0712f9194389a",
+    "metadata": {"name": "vite", "full_name": "vitejs/vite", "description": "Next generation frontend tooling. It's fast!", "language": "TypeScript", "private": false, "stars": 82170, "forks": 8599, "open_issues_count": 757, "default_branch": "main", "html_url": "https://github.com/vitejs/vite", "created_at": "2020-04-21T05:03:57Z", "updated_at": "2026-08-02T11:01:05Z"}
+  },
+  {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "ref": "546f18469c30fb1748da21f044189f2f83639ea6",
+    "metadata": {"name": "full-stack-fastapi-template", "full_name": "fastapi/full-stack-fastapi-template", "description": "Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.", "language": "TypeScript", "private": false, "stars": 44548, "forks": 8859, "open_issues_count": 23, "default_branch": "master", "html_url": "https://github.com/fastapi/full-stack-fastapi-template", "created_at": "2019-02-23T15:08:34Z", "updated_at": "2026-08-02T09:01:02Z"}
+  },
+  {
+    "repo": "django/djangoproject.com",
+    "ref": "4744e9ef8f27c113586fd062d7028e70d6554340",
+    "metadata": {"name": "djangoproject.com", "full_name": "django/djangoproject.com", "description": "Source code to djangoproject.com", "language": "Python", "private": false, "stars": 2009, "forks": 1109, "open_issues_count": 194, "default_branch": "main", "html_url": "https://github.com/django/djangoproject.com", "created_at": "2010-05-28T11:27:09Z", "updated_at": "2026-07-28T15:14:38Z"}
+  },
+  {
+    "repo": "nestjs/typescript-starter",
+    "ref": "c4d9330f5513eda0fb5df594f6b34a11fde1a934",
+    "metadata": {"name": "typescript-starter", "full_name": "nestjs/typescript-starter", "description": "Nest framework TypeScript starter :coffee:", "language": "TypeScript", "private": false, "stars": 2131, "forks": 1258, "open_issues_count": 13, "default_branch": "master", "html_url": "https://github.com/nestjs/typescript-starter", "created_at": "2017-02-25T14:10:34Z", "updated_at": "2026-07-30T09:47:21Z"}
+  },
+  {
+    "repo": "psf/requests",
+    "ref": "414f0513c33883adf6f2b46901d4f0b38a455851",
+    "metadata": {"name": "requests", "full_name": "psf/requests", "description": "A simple, yet elegant, HTTP library.", "language": "Python", "private": false, "stars": 54200, "forks": 10058, "open_issues_count": 233, "default_branch": "main", "html_url": "https://github.com/psf/requests", "created_at": "2011-02-13T18:38:17Z", "updated_at": "2026-08-02T07:11:27Z"}
+  },
+  {
+    "repo": "pallets/click",
+    "ref": "00e592cea702e0b2caa0dee42489fdb1c22cd845",
+    "metadata": {"name": "click", "full_name": "pallets/click", "description": "Python composable command line interface toolkit", "language": "Python", "private": false, "stars": 17605, "forks": 1906, "open_issues_count": 91, "default_branch": "main", "html_url": "https://github.com/pallets/click", "created_at": "2014-04-24T09:52:19Z", "updated_at": "2026-08-02T09:22:10Z"}
+  },
+  {
+    "repo": "pnpm/pnpm",
+    "ref": "c2b2f1578a580f45fe910856185825349656f0d1",
+    "metadata": {"name": "pnpm", "full_name": "pnpm/pnpm", "description": "Fast, disk space efficient package manager", "language": "Rust", "private": false, "stars": 35935, "forks": 1608, "open_issues_count": 2492, "default_branch": "main", "html_url": "https://github.com/pnpm/pnpm", "created_at": "2016-01-28T07:40:43Z", "updated_at": "2026-08-02T11:32:49Z"}
+  },
+  {
+    "repo": "octocat/Hello-World",
+    "ref": "7fd1a60b01f91b314f59955a4e4d4e80d8edf11d",
+    "metadata": {"name": "Hello-World", "full_name": "octocat/Hello-World", "description": "My first repository on GitHub!", "language": null, "private": false, "stars": 3741, "forks": 6365, "open_issues_count": 6803, "default_branch": "master", "html_url": "https://github.com/octocat/Hello-World", "created_at": "2011-01-26T19:01:12Z", "updated_at": "2026-08-02T06:08:42Z"}
+  }
+]

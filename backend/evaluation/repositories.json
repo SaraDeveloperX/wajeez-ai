@@ -1,0 +1,101 @@
+[
+  {
+    "repo": "nextjs/saas-starter",
+    "category": "Next.js application",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["saas", "next", "stripe", "subscription"],
+    "expected_technologies": ["Next.js", "React", "TypeScript"],
+    "expected_node_types": ["ui", "database", "auth"],
+    "entry_patterns": ["app/page.tsx", "app/layout.tsx"],
+    "gold_important_patterns": ["README.md", "package.json", "app/page.tsx", "app/layout.tsx", "app/**/page.tsx", "app/**/route.ts", "lib/**", "middleware.ts"]
+  },
+  {
+    "repo": "vitejs/vite",
+    "category": "React or Vite application/tooling",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["vite", "frontend", "build", "development"],
+    "expected_technologies": ["TypeScript"],
+    "expected_node_types": ["service", "tooling"],
+    "entry_patterns": ["packages/vite/src/node/cli.ts", "packages/vite/src/node/index.ts"],
+    "gold_important_patterns": ["README.md", "package.json", "pnpm-workspace.yaml", "packages/vite/package.json", "packages/vite/src/node/cli.ts", "packages/vite/src/node/index.ts", "packages/vite/src/node/server/**", "packages/vite/src/node/build.ts"]
+  },
+  {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "category": "FastAPI application and monorepo",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["fastapi", "full stack", "react", "api"],
+    "expected_technologies": ["FastAPI", "React", "TypeScript"],
+    "expected_node_types": ["ui", "api", "database"],
+    "entry_patterns": ["backend/app/main.py", "frontend/src/main.tsx"],
+    "gold_important_patterns": ["README.md", "backend/pyproject.toml", "frontend/package.json", "backend/app/main.py", "backend/app/api/**", "backend/app/models.py", "frontend/src/main.tsx", "frontend/src/routes/**"]
+  },
+  {
+    "repo": "django/djangoproject.com",
+    "category": "Django application",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["django", "website", "documentation", "project"],
+    "expected_technologies": ["Django", "Python"],
+    "expected_node_types": ["ui", "database"],
+    "entry_patterns": ["manage.py", "**/wsgi.py", "**/urls.py"],
+    "gold_important_patterns": ["README*", "pyproject.toml", "requirements*.txt", "manage.py", "**/settings.py", "**/urls.py", "**/wsgi.py", "**/models.py", "**/views.py"]
+  },
+  {
+    "repo": "nestjs/typescript-starter",
+    "category": "NestJS application",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["nest", "typescript", "starter", "server"],
+    "expected_technologies": ["NestJS", "TypeScript"],
+    "expected_node_types": ["api", "service"],
+    "entry_patterns": ["src/main.ts", "src/app.module.ts"],
+    "gold_important_patterns": ["README.md", "package.json", "src/main.ts", "src/app.module.ts", "src/app.controller.ts", "src/app.service.ts", "src/**/*.spec.ts", "nest-cli.json"]
+  },
+  {
+    "repo": "psf/requests",
+    "category": "Python library",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["http", "python", "request", "library"],
+    "expected_technologies": ["Python"],
+    "expected_node_types": ["service"],
+    "entry_patterns": ["src/requests/api.py", "src/requests/__init__.py"],
+    "gold_important_patterns": ["README.md", "pyproject.toml", "src/requests/__init__.py", "src/requests/api.py", "src/requests/sessions.py", "src/requests/models.py", "src/requests/adapters.py", "src/requests/exceptions.py"]
+  },
+  {
+    "repo": "pallets/click",
+    "category": "CLI application/library",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["command line", "cli", "python", "click"],
+    "expected_technologies": ["Python"],
+    "expected_node_types": ["service"],
+    "entry_patterns": ["src/click/core.py", "src/click/__init__.py"],
+    "gold_important_patterns": ["README.md", "pyproject.toml", "src/click/__init__.py", "src/click/core.py", "src/click/decorators.py", "src/click/parser.py", "src/click/types.py", "tests/**"]
+  },
+  {
+    "repo": "pnpm/pnpm",
+    "category": "Large monorepo",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["package manager", "pnpm", "node", "workspace"],
+    "expected_technologies": ["TypeScript"],
+    "expected_node_types": ["service", "tooling"],
+    "entry_patterns": ["pnpm/src/main.ts", "pnpm/src/index.ts"],
+    "gold_important_patterns": ["README.md", "package.json", "pnpm-workspace.yaml", "pnpm/package.json", "pnpm/src/main.ts", "pnpm/src/index.ts", "packages/**/src/index.ts", "packages/**/package.json"]
+  },
+  {
+    "repo": "octocat/Hello-World",
+    "category": "Small repository",
+    "ref": "",
+    "metadata": {},
+    "purpose_keywords": ["hello", "world", "example"],
+    "expected_technologies": [],
+    "expected_node_types": [],
+    "entry_patterns": [],
+    "gold_important_patterns": ["README"]
+  }
+]

@@ -1,0 +1,39 @@
+# ── Environment / Secrets ─────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# ── Node ──────────────────────────────────────────────
+node_modules/
+
+# ── IDE ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# Local audit/browser artifacts
+.tmp/
+/.artifacts/
+/.playwright-mcp/
+/landing-audit-*.png
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+backend/evaluation/results/
+# Supabase CLI local state
+supabase/.temp/

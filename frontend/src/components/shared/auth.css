@@ -1,0 +1,100 @@
+.wajeez-navbar {
+  --navbar-control-size: 44px;
+  --navbar-logo-height: 36px;
+  --navbar-content-width: 1200px;
+  --navbar-gutter: 24px;
+  --navbar-sign-in-width: 148px;
+  --navbar-auth-slot-width: var(--navbar-sign-in-width);
+  --navbar-popover-inset: var(--navbar-gutter);
+  --navbar-sign-in-bg: var(--navy);
+  --navbar-sign-in-interaction-bg: var(--button-bg-hover);
+}
+.wajeez-navbar :where(a, button) {
+  font-family: var(--font-brand);
+  font-weight: 500;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+.wajeez-navbar-inner {
+  width: 100%;
+  max-width: var(--navbar-content-width);
+  height: var(--navbar-height);
+  padding-inline: var(--navbar-gutter);
+}
+.wajeez-navbar-logo {
+  width: auto;
+  height: var(--navbar-logo-height);
+  object-fit: contain;
+}
+.wajeez-navbar-control { height: var(--navbar-control-size); }
+.wajeez-navbar .wajeez-sign-in {
+  width: var(--navbar-sign-in-width);
+  padding-inline: 16px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background-color: var(--navbar-sign-in-bg);
+  color: var(--inverse-text);
+}
+.wajeez-navbar .wajeez-sign-in:hover {
+  background-color: var(--navbar-sign-in-interaction-bg);
+}
+.wajeez-navbar .wajeez-sign-in:active {
+  background-color: var(--button-bg-active);
+}
+.wajeez-auth-slot {
+  width: var(--navbar-auth-slot-width);
+  height: var(--navbar-control-size);
+}
+.wajeez-auth-placeholder { width: var(--navbar-control-size); }
+@media (min-width: 1024px) {
+  .wajeez-navbar {
+    --navbar-gutter: 32px;
+    --navbar-auth-slot-width: 212px;
+  }
+}
+.wajeez-navbar .wajeez-sign-in-panel {
+  width: 320px;
+  max-width: calc(100vw - 2 * var(--navbar-popover-inset));
+  box-shadow: none;
+}
+.wajeez-navbar .wajeez-auth-action {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.wajeez-navbar .wajeez-account-trigger {
+  min-width: var(--navbar-control-size);
+  background: transparent;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.wajeez-navbar .wajeez-account-trigger:hover { background: #F7F8FA; box-shadow: none; }
+.wajeez-navbar .wajeez-account-menu {
+  width: 248px;
+  max-width: calc(100vw - 2 * var(--navbar-popover-inset));
+  border: 1px solid #D2D7DF;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: none;
+  color: #1B202B;
+  --text-muted: #6B7280;
+  --text-main: #1B202B;
+  --navy: #1B202B;
+}
+.wajeez-navbar .wajeez-account-menu [role="menuitem"] { min-height: 44px; border-radius: 7px; }
+.wajeez-navbar .wajeez-account-menu [role="menuitem"]:hover { background: #F7F8FA; color: #1B202B; }
+.wajeez-navbar .wajeez-account-menu > button:last-child { color: #6B7280; }
+.wajeez-navbar .wajeez-account-menu [role="menuitem"] svg { display: none; }
+.wajeez-navbar .wajeez-auth-progress,
+.wajeez-navbar .wajeez-auth-progress:hover {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  box-shadow: none;
+  cursor: wait;
+}
+.wajeez-auth-spinner { width: 12px; height: 12px; border: 1.5px solid #D2D7DF; border-top-color: #566273; border-radius: 50%; animation: wajeez-auth-spin 900ms linear infinite; }
+@keyframes wajeez-auth-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .wajeez-auth-spinner { animation: none; } }

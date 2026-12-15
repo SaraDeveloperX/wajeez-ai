@@ -1,0 +1,52 @@
+# LOCAL REVIEW ONLY. Applying a Blueprint creates its first deployment.
+# The branch exists locally only; publishing/deploying requires separate approval.
+# This contains a new staging service only. Do not attach production env groups.
+services:
+  - type: web
+    name: wajeez-staging
+    runtime: python
+    repo: https://github.com/SaraDeveloperX/wajeez
+    branch: wajeez-staging
+    rootDir: backend
+    region: virginia
+    plan: free
+    numInstances: 1
+    autoDeployTrigger: 'off'
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: REQUIRE_AUTH
+        value: 'false'
+      - key: RATE_LIMIT_ENABLED
+        value: 'true'
+      - key: GUEST_DAILY_ANALYSIS_LIMIT
+        value: '20'
+      - key: USER_DAILY_ANALYSIS_LIMIT
+        value: '50'
+      - key: ANALYSIS_RATE_LIMIT_PER_MINUTE
+        value: '5'
+      - key: MAX_ACTIVE_ANALYSES_PER_KEY
+        value: '1'
+      - key: ANALYSIS_TIMEOUT_SECONDS
+        value: '90'
+      - key: ENABLE_INITIAL_INDEXING
+        value: 'false'
+      # Explicitly confirm the existing isolated staging project before applying.
+      - key: SUPABASE_URL
+        value: https://fvkxxglqhpawsqaucaie.supabase.co
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_JWT_SECRET
+        sync: false
+      - key: RATE_LIMIT_IP_HASH_SECRET
+        generateValue: true
+      # Matching staging-only 64-lowercase-hex key on Vercel and Render.
+      - key: WAJEEZ_API_PROXY_SECRET
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
