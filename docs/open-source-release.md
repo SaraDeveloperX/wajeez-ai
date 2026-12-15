@@ -5,10 +5,11 @@ working checklist, not a claim that the application is secure or production-read
 
 ## Required before public visibility
 
-- [ ] Review all Git refs, history, binary assets and complete blobs with Gitleaks
-      or equivalent. Investigate redacted findings and rotate exposed credentials.
-- [ ] Verify backend/frontend dependency installation and vulnerability audits.
-      Run the full regression suites and build in a clean checkout.
+- [x] The independent source-only repository passed the configured history and
+      source Gitleaks checks. This is not a guarantee that all possible secrets
+      or binary data have been detected.
+- [x] Independent CI passed dependency installation, regression suites, build
+      and dependency audits (run 49485617922). Recheck after code changes.
 - [ ] Verify private-repository denial across Analyze, legacy Ask, persistent Ask,
       raw content, and cached/indexed data. Use mock or synthetic private data.
       Configure a GitHub token with no private repository access. The raw-download
@@ -27,9 +28,12 @@ working checklist, not a claim that the application is secure or production-read
 - [x] Imported the verified source snapshot into a separate private repository
       (`wajeez-ai`) without importing the original Git history. Do not make the
       original repository public: removed assets remain in its Git history.
-- [ ] Review privacy disclosures and retention for stored analysis/Ask data,
-      OpenAI and Pinecone processing, and repository visibility changes.
-- [ ] Add a code of conduct and enable a private vulnerability reporting channel.
+- [x] Document source-level data flows, retention and safe evaluation settings
+      in [data-handling.md](data-handling.md).
+- [ ] Verify deployment-specific privacy disclosures, retention and deletion
+      for real users and provider accounts.
+- [x] Add a contributor code of conduct.
+- [ ] Enable a private vulnerability reporting channel in repository settings.
 - [ ] Verify a clean end-to-end sign-in → Analyze → Ask → History flow on an
       isolated test deployment, not production.
 - [ ] Obtain the maintainer's explicit approval before making the repository
@@ -68,3 +72,11 @@ No application is submitted by this checklist.
 The release workflow exports a source-only ZIP from the verified candidate commit using `git archive`. It excludes Git history by construction, checks for font binaries and non-approved graphic assets, scans the extracted source, and stores the ZIP as a private Actions artifact. This is not a public release. Import into a separate empty private repository, make a fresh initial commit, rerun checks, review unresolved gates, and obtain approval before public visibility.
 
 The separate repository now owns its independent CI configuration. Its source snapshot passed the original candidate checks; repeat all checks on the new repository's own main branch before public visibility.
+
+## Source publication versus hosted deployment
+
+A source-only publication does not deploy the application or authorize changes to
+its production services. Unchecked runtime, privacy and isolation items remain
+open; they must be resolved before describing a hosted deployment as verified
+or production-ready. Keep the original repository private. Public visibility
+of the separate source edition requires the maintainer's explicit approval.

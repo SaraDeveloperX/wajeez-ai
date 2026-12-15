@@ -95,6 +95,10 @@ Wajeez is intended for public GitHub repositories only. If you configure `GITHUB
 
 See [security reporting](SECURITY.md), [contribution guidance](CONTRIBUTING.md), and the [public release checklist](docs/open-source-release.md). This release candidate uses system fonts and replacement wordmarks; original font and branding assets are not included in the public-source snapshot. Publication is subject to maintainer approval.
 
+## Data handling and deployment
+
+Read the [data handling and deployment safeguards](docs/data-handling.md) before connecting external services. Use isolated development credentials and review the known limitations before hosting the application for real users. Automated CI is not a production security certification.
+
 ## Status
 
 Actively developed. Production release requires configured services and a verified authentication → analysis → Ask → History flow.
